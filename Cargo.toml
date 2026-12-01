@@ -26,7 +26,7 @@ diesel_migrations = { version = "2.4", features = ["sqlite"] }
 # Bundled SQLite so a build never depends on the host having libsqlite3-dev, and every platform
 # gets the same engine version. Diesel pulls this crate in transitively; naming it here is what
 # lets us turn `bundled` on.
-libsqlite3-sys = { version = "0.39", features = ["bundled"] }
+libsqlite3-sys = { version = "0.40", features = ["bundled"] }
 anyhow = "1"
 thiserror = "2"
 chrono = { version = "0.4", features = ["serde"] }
