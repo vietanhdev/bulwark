@@ -135,7 +135,7 @@ jobs:
           toolchain: stable
           # The tarball's CLI is a static musl build (see "Build static CLI" below).
           targets: ${{ matrix.arch }}-unknown-linux-musl
-      - uses: Swatinem/rust-cache@c8037a86dde8214a8310e9f54a8fc61ab362aa31 # v2
+      - uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
         with:
           # Explicit, even though the action already folds the matrix into its key: an x86_64
           # cache restored into an aarch64 build would poison target/ with foreign objects, and
@@ -645,7 +645,7 @@ jobs:
       - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # stable
         with:
           toolchain: stable
-      - uses: Swatinem/rust-cache@c8037a86dde8214a8310e9f54a8fc61ab362aa31 # v2
+      - uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
         with:
           key: ${{ matrix.os }}-${{ matrix.arch }}
 

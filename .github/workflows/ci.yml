@@ -68,7 +68,7 @@ jobs:
           components: clippy, rustfmt
 
       - name: Cache cargo
-        uses: Swatinem/rust-cache@c8037a86dde8214a8310e9f54a8fc61ab362aa31 # v2
+        uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
 
       # webkit2gtk + friends, needed to compile bulwark-app's Tauri backend on Linux.
       - name: Install Tauri Linux dependencies
@@ -265,7 +265,7 @@ jobs:
           toolchain: stable
 
       - name: Cache cargo
-        uses: Swatinem/rust-cache@c8037a86dde8214a8310e9f54a8fc61ab362aa31 # v2
+        uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # v2
 
       - name: Run e2e fixture tests
         run: cargo test -p bulwarkctl --test e2e -- --ignored --test-threads=1
