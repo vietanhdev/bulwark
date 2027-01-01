@@ -23,7 +23,7 @@ serde_json.workspace = true
 anyhow.workspace = true
 chrono.workspace = true
 # No-echo passphrase prompt for `ssh protect`. Tiny, no transitive bloat.
-rpassword = "7"
+rpassword = "8"
 
 # Terminal width for the report, and the standard "reader went away" exit (see `main.rs`).
 [target.'cfg(unix)'.dependencies]
